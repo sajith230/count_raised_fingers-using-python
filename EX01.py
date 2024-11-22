@@ -4,6 +4,8 @@ from gtts import gTTS
 import os
 import tempfile
 
+import utils.transport
+import utils.session
 class TextToSpeechApp:
     def __init__(self, root):
         self.root = root
